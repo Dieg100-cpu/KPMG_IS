@@ -9,6 +9,7 @@ Identify the most suitable AI approach for receipt processing, evaluate model pe
 
 ## Outsourcing candidate search and cost estimates
 - https://drive.google.com/file/d/1mmTJO0VA8oEVNdmaPyT3cdVZ9_Z9TGa5/view?usp=sharing
+- Total cost: approximately $58,000–$60,000
 
 ## Outsourcing strategy
 The AI-assisted receipt upload portal should remain an internal solution because it processes sensitive financial and employee expense data that requires strong security and access controls. Keeping the system in-house allows WOC to maintain direct oversight of financial records, compliance requirements, and audit trail integrity.
