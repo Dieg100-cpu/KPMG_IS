@@ -33,6 +33,6 @@ Use the links below to navigate the project deliverables.
 
 1. **[Tableau Dashboard & Business Strategy](Tableau%20Dashboard%20%26%20Business%20Strategy/README.md)** — Tableau dashboard and business strategy for identifying expense and spending trends.
 2. **[AI Social Media Assistant](AI%20Social%20Media%20Assistant/README.md)** — Placeholder repository artifact for the AI social media assistant project.
-3. **[AI Strategy and Outsourcing Decision](AI%20Strategy%20and%20Outsourcing%20Decision/README.md)** — Placeholder repository artifact for the AI strategy and outsourcing decision project.
-4. **[Building a Web Page with ChatGPT — Business Process Improvement](Building%20a%20Web%20Page%20with%20ChatGPT%20-%20Business%20Process%20Improvement/README.md)** — Placeholder artifact covering a ChatGPT-built web page for business process improvement.
-5. **[Mobile App Using Thunkable](Mobile%20App%20Using%20Thunkable/README.md)** — Placeholder artifact for the Thunkable mobile application.
+3. **[AI Strategy and Outsourcing Decision](AI%20Strategy%20and%20Outsourcing%20Decision/README.md)** — Evaluate AI approaches for receipt processing and determine whether the solution should be developed internally or outsourced.
+4. **[Building a Web Page with ChatGPT — Business Process Improvement](Building%20a%20Web%20Page%20with%20ChatGPT%20-%20Business%20Process%20Improvement/README.md)** — Improve a business process by designing and developing a web page with assistance from ChatGPT.
+5. **[Mobile App Using Thunkable](Mobile%20App%20Using%20Thunkable/README.md)** — Create a mobile expense submission app for WOC employees to enter expense details and receive a receipt reminder.
