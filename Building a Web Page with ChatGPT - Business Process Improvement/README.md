@@ -9,7 +9,7 @@ Improve a business process by designing and developing a web page with assistanc
 - https://drive.google.com/file/d/1Tq-PpIziWjEolR__3hEzSMH2BMUOz80V/view?usp=sharing
 
 ## Screenshots showing the prompts used to create and improve each version
-
+- https://drive.google.com/file/d/15KZ7M_mRkkTw_Zv2PhCOGukEsD7d-hNW/view?usp=sharing
 
 ## Word report
 - https://docs.google.com/document/d/1SfduRelQADOLEwQPjzBOrMvyU0m0g_8X/edit?usp=sharing&ouid=109087834496475334861&rtpof=true&sd=true
