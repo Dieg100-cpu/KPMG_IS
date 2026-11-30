@@ -21,4 +21,8 @@ Include screenshots of the Project setup, Project instructions, and knowledge fi
 -https://drive.google.com/file/d/1Y66l6xmeKPAVBk1i_nRn98Cqsa1lf_aU/view?usp=sharing
 
 ## Your final report
-Include the evaluation, reflection, and management recommendation.
+**Evaluation:** The AI assistant successfully created platform-specific social media content for Wasatch Outfitters Collective, but initial testing revealed that some advertisements needed stronger captions, relevant hashtags, and clearer calls-to-action. After revising the instructions and knowledge base, the generated content better matched the company's brand and marketing goals.
+
+**Reflection:** This project demonstrated how AI can improve social media efficiency, creativity, and audience engagement while showing the importance of human review for accuracy, privacy, and brand authenticity.
+
+**Recommendation to Management:** Wasatch Outfitters Collective should consider using the AI assistant to support social media content creation, provided employees review and approve posts before publication and continue improving the system through testing and feedback.
