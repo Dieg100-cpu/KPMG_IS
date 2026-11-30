@@ -16,8 +16,9 @@ Include screenshots of the Project setup, Project instructions, and knowledge fi
 ## Screenshots of test cases
 -https://drive.google.com/file/d/1qzojgFyxcx_mRPGAy_QfPi4vbhko3TfU/view?usp=sharing
 
-## Evidence of one testing failure and revision
+## Evidence of failure and revision
 -https://drive.google.com/file/d/1u7Iqy7FJ_oGyrgD8te9YFEMtxwenXSwg/view?usp=sharing
+-https://drive.google.com/file/d/1Y66l6xmeKPAVBk1i_nRn98Cqsa1lf_aU/view?usp=sharing
 
 ## Your final report
 Include the evaluation, reflection, and management recommendation.
