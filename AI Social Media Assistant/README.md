@@ -8,7 +8,7 @@ Wasatch Outfitters Collective is a Utah-based outdoor recreation company special
 
 ## Your social media information-system workflow diagram
 The system collects company information, brand guidelines, and marketing objectives as inputs for the AI assistant. AI processes the information into platform-specific posts, hashtags, and image suggestions, which require human review and approval before publishing. Engagement metrics, comments, and customer feedback are analyzed to improve future content
-- https://drive.google.com/file/d/1WVlm1Nw0RMP3yZIIZZFQBAPWb_Fvy_Zi/view?usp=sharing
+-https://drive.google.com/file/d/1WVlm1Nw0RMP3yZIIZZFQBAPWb_Fvy_Zi/view?usp=sharing
 
 ## Screenshots of the ChatGPT Project setup
 Include screenshots of the Project setup, Project instructions, and knowledge files.
@@ -17,7 +17,7 @@ Include screenshots of the Project setup, Project instructions, and knowledge fi
 -https://drive.google.com/file/d/1qzojgFyxcx_mRPGAy_QfPi4vbhko3TfU/view?usp=sharing
 
 ## Evidence of one testing failure and revision
-Document the testing failure and the revision made to the instructions or knowledge base.
+-https://drive.google.com/file/d/1u7Iqy7FJ_oGyrgD8te9YFEMtxwenXSwg/view?usp=sharing
 
 ## Your final report
 Include the evaluation, reflection, and management recommendation.
