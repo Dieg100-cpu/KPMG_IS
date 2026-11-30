@@ -10,8 +10,9 @@ Wasatch Outfitters Collective is a Utah-based outdoor recreation company special
 The system collects company information, brand guidelines, and marketing objectives as inputs for the AI assistant. AI processes the information into platform-specific posts, hashtags, and image suggestions, which require human review and approval before publishing. Engagement metrics, comments, and customer feedback are analyzed to improve future content
 -https://drive.google.com/file/d/1WVlm1Nw0RMP3yZIIZZFQBAPWb_Fvy_Zi/view?usp=sharing
 
-## Screenshots of the ChatGPT Project setup
-Include screenshots of the Project setup, Project instructions, and knowledge files.
+## Screenshot of the ChatGPT Project setup
+-https://drive.google.com/file/d/1KRHgisKUSI64J0G2DXMb-lOD3skeS-NR/view?usp=sharing
+
 
 ## Screenshots of test cases
 -https://drive.google.com/file/d/1qzojgFyxcx_mRPGAy_QfPi4vbhko3TfU/view?usp=sharing
