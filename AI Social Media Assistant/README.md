@@ -13,8 +13,8 @@ The system collects company information, brand guidelines, and marketing objecti
 ## Screenshots of the ChatGPT Project setup
 Include screenshots of the Project setup, Project instructions, and knowledge files.
 
-## Screenshots of at least four test cases
-Provide test cases showing different platforms, audiences, tones, objectives, or creativity levels.
+## Screenshots of test cases
+-https://drive.google.com/file/d/1qzojgFyxcx_mRPGAy_QfPi4vbhko3TfU/view?usp=sharing
 
 ## Evidence of one testing failure and revision
 Document the testing failure and the revision made to the instructions or knowledge base.
